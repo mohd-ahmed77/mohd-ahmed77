@@ -16,7 +16,7 @@ Final-year **B.Tech Computer Science** student at **Jamia Hamdard, New Delhi**, 
 - **What Post-Training Suppresses and What Persists: A Controlled Study of Anti-Muslim Bias Across LLM Development Stages**
   Muslims in ML Workshop @ **NeurIPS 2026** · accepted, poster · [OpenReview](https://openreview.net/forum?id=cDYak3Ljag)
 - **One Signal, Two Settings: Cross-Modal Grounding for Object Hallucination Detection under Prompted and Open-Ended Generation**
-  ICAIDIET 2026 · accepted
+  RAIT 2027, IIT (ISM) Dhanbad · accepted
 - **Explainable Brain Tumor Classification Using InceptionV3 With CBAM: A Multi-Seed Controlled Ablation and Mask-Based XAI Evaluation on BRISC2025**
   AISummit 2026, Bennett University · accepted (IEEE Xplore)
 - Plus three papers under review (L4DC 2027, MusIML 2026 CCIS Proceedings). [Full list →](https://mohd-ahmed77.github.io/publications/)
