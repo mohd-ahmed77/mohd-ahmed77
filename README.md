@@ -2,15 +2,17 @@
 
 Final-year **B.Tech Computer Science** student at **Jamia Hamdard, New Delhi**, working on **trustworthy AI**: how bias, hallucination and unreliable explanations arise in modern models, and how to measure them properly.
 
-🌐 **Portfolio:** [mohd-ahmed77.github.io](https://mohd-ahmed77.github.io) · 📄 [CV](https://mohd-ahmed77.github.io/assets/pdf/Mohd_Ahmed_CV.pdf) · 📝 [OpenReview](https://openreview.net/profile?id=~MOHD_AHMED1) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-ahmed-094859245/) · ✉️ mohdahmed752390@gmail.com
+🌐 **Portfolio:** [mohd-ahmed77.github.io](https://mohd-ahmed77.github.io) · 📄 [CV](https://mohd-ahmed77.github.io/assets/pdf/Mohd_Ahmed_CV.pdf) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=04XtFZAAAAAJ&hl=en) · 📝 [OpenReview](https://openreview.net/profile?id=~MOHD_AHMED1) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-ahmed-094859245/) · 📊 [Kaggle](https://www.kaggle.com/mohdahmed752390) · 🤗 [Hugging Face](https://huggingface.co/jhu7523) · ✉️ mohdahmed752390@gmail.com
 
 🎓 I am applying for **fully funded MS / PhD programmes in AI** for 2027.
 
 ### 🔬 Research interests
-- **Bias and safety in LLMs**: which harmful associations post-training removes, and which it only hides
-- **Hallucination in vision-language models**: using a model's own hidden states to detect unsupported claims
-- **Trustworthy agentic AI**: checking tool-using and multi-agent systems against independent evidence
-- **Reliable explainability**: do explanations point to the right evidence, especially in medical imaging?
+Vision-language models (VLMs) and their hallucinations, AI agents, Vision Transformers and hybrid CNN–Transformer models, and computer vision for medical imaging.
+- **VLM hallucination**: using a model's own hidden states to detect claims the image does not support
+- **Agentic AI**: checking tool-using and multi-agent systems against independent evidence
+- **ViTs and hybrid CNN–Transformers**: what attention adds over convolution, and when it really helps
+- **Medical imaging**: reliable classifiers whose explanations point to the right evidence
+- **Bias and safety in LLMs**: what post-training removes, and what it only hides
 
 ### 📚 Publications
 - **What Post-Training Suppresses and What Persists: A Controlled Study of Anti-Muslim Bias Across LLM Development Stages**
@@ -24,7 +26,7 @@ Final-year **B.Tech Computer Science** student at **Jamia Hamdard, New Delhi**, 
 ### 🛠️ Things I've built
 | Project | What it is |
 | --- | --- |
-| [**Zoro**](https://github.com/Nouman-wp/Zoro-MCPGuard) · ETHGlobal Mumbai | Firewall between AI agents and MCP servers: audited tools, per-call checks, human approval for risky actions |
+| [**Zoro**](https://github.com/Nouman-wp/Zoro-MCPGuard) · [ETHGlobal Mumbai](https://ethglobal.com/showcase/zoro-eg0dr) | Firewall between AI agents and MCP servers: audited tools, per-call checks, human approval for risky actions |
 | [**Yuki**](https://github.com/Nouman-wp/NEAR-Protocol) · NEAR Hackathon | Clearing house for 45 AI agents trading work via sealed-bid auctions; netting cut transfers 68 → 11 |
 | [**Pixal**](https://github.com/Nouman-wp/pixal-releases) · Microsoft Store | Local-first AI photo manager with on-device face grouping and search |
 | [**GenAI Assistant**](https://github.com/mohd-ahmed77/Groq_Ai-Personal-Assisstant) | Conversational assistant on the Groq API with multi-turn memory |
